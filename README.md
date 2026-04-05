@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Paolo 👋
 
-<!--
-**paolorosalesdev/paolorosalesdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Information Technology Graduate  
+💻 Junior Web Developer (PHP & MySQL)  
+📍 Philippines | Open to Remote Work  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- HTML5, CSS3, JavaScript  
+- PHP (Backend Development)  
+- MySQL (phpMyAdmin)  
+- Git & GitHub  
+- XAMPP, Atom  
+- Figma, Canva  
+
+---
+
+## 💼 Experience
+**OJT Intern – Digital Operations & QA**  
+- Performed QA testing and debugging for web platform stability  
+- Managed content updates and supported QR code integration  
+- Documented bugs and assisted in feature testing  
+
+---
+
+## 📌 Featured Project
+### UCC IskolarEase
+A web-based scholarship management system for automating student applications.
+
+🔗 https://github.com/paolorosalesdev/ucc-iskolarease  
+
+---
+
+## 📫 Contact Me
+- Email: paolo.rosales.dev@gmail.com  
+- LinkedIn: https://linkedin.com/in/paolo-rosales  
